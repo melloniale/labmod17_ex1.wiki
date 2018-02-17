@@ -8,8 +8,7 @@
 
 ## base di lavoro
 
-### Creazione di un cilindro che si sovrappone alla testa della chiave inglese e di un parallelepipedo che si sovrappone al manico della chiave.
-Dopo aver trasformato i solidi in "editable poly" e successivamente applicando il comando "edit poly" sposto i vari vertici il modo da ottenere la forma dell'oggetto.
+### Creazione di un cilindro che si sovrappone alla testa della chiave inglese e di un parallelepipedo che si sovrappone al manico della chiave. Dopo aver trasformato i solidi in "editable poly" e successivamente applicando il comando "edit poly" sposto i vari vertici il modo da ottenere la forma dell'oggetto.
 
 ![](https://github.com/melloniale/labmod17_ex1/blob/master/img/tutorial/tutorial1.02.JPG)
 
@@ -19,15 +18,13 @@ Dopo aver trasformato i solidi in "editable poly" e successivamente applicando i
 
 ## realizzazione
 
-### Attaccare i due solidi con il comando "attach" in modo tale da poterli unificare in un unico solido. 
-Attribuisco "crease" uguale a 1 agli "edge" che devono essere retti e inserisco degli "swiftloop" per rendere il modello identico all'oggetto originale senza modificarne la topologia. 
+### Attaccare i due solidi con il comando "attach" in modo tale da poterli unificare in un unico solido. Attribuisco "crease" uguale a 1 agli "edge" che devono essere retti e inserisco degli "swiftloop" per rendere il modello identico all'oggetto originale senza modificarne la topologia. 
 
 ![](https://github.com/melloniale/labmod17_ex1/blob/master/img/tutorial/tutorial1.04.JPG)
 
 ## ultime cose
 
-### Con il comando "extrude" creo i "rigonfiamenti" sul manico della chiave inglese. Dopo questo passaggio con il comando "mirror" creo una copia perfetta, ma simmetrica, dell'oggetto. 
-Grazie al comando "weld" unisco le due copie simmetriche dell'oggetto.
+### Con il comando "extrude" creo i "rigonfiamenti" sul manico della chiave inglese. Dopo questo passaggio con il comando "mirror" creo una copia perfetta, ma simmetrica, dell'oggetto. Grazie al comando "weld" unisco le due copie simmetriche dell'oggetto.
 
 ![](https://github.com/melloniale/labmod17_ex1/blob/master/img/tutorial/tutorial1.05.JPG)
 
